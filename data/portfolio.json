@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24T02:33:06.706Z",
+  "updated": "2026-11-30T01:33:42.241Z",
   "trades": [
     {
       "id": "T-0001",
@@ -58,17 +58,6 @@
     }
   ],
   "watchlist": [
-    {
-      "id": "W-0001",
-      "ticker": "SHOE",
-      "added": "2026-09-07",
-      "price_at_add": 14.07,
-      "target_price": 11,
-      "qty": null,
-      "quote_symbol": null,
-      "notes": "",
-      "created": "2026-09-07T03:06:39.005Z"
-    },
     {
       "id": "W-0002",
       "ticker": "MKC",
@@ -146,6 +135,22 @@
         "notes": ""
       },
       "created": "2026-11-19T06:41:42.134Z"
+    },
+    {
+      "id": "H-0003",
+      "ticker": "SHOE",
+      "added": "2026-11-30",
+      "price_at_add": 11.34,
+      "quote_symbol": null,
+      "reason": "",
+      "from_watch": {
+        "id": "W-0001",
+        "added": "2026-09-07",
+        "price_at_add": 14.07,
+        "target_price": 11,
+        "notes": ""
+      },
+      "created": "2026-11-30T01:33:41.588Z"
     }
   ],
   "ideas": [
