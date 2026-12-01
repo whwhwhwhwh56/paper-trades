@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-01T09:20:54+00:00",
+ "asof": "2026-12-01T09:53:12+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-01T09:19:45+00:00",
+   "asof": "2026-12-01T09:52:25+00:00",
    "ccy": "USD",
-   "ext": 226.31,
+   "ext": 226.6,
    "mkt": "early_trading",
    "name": "Adobe Inc.",
    "prev": 226.43,
-   "price": 226.31,
+   "price": 226.6,
    "provider": "massive"
   },
   "APTV": {
@@ -43,13 +43,13 @@
    "provider": "yahoo"
   },
   "DECK": {
-   "asof": "2026-12-01T09:09:10+00:00",
+   "asof": "2026-12-01T09:39:07+00:00",
    "ccy": "USD",
-   "ext": 84.09,
+   "ext": 84.9,
    "mkt": "early_trading",
    "name": "Deckers Outdoor Corp",
    "prev": 83.42,
-   "price": 84.09,
+   "price": 84.9,
    "provider": "massive"
   },
   "EPD": {
@@ -83,13 +83,13 @@
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-01T09:18:03+00:00",
+   "asof": "2026-12-01T09:26:46+00:00",
    "ccy": "USD",
-   "ext": 59.14,
+   "ext": 58.91,
    "mkt": "early_trading",
    "name": "PayPal Holdings, Inc. Common Stock",
    "prev": 59.16,
-   "price": 59.14,
+   "price": 58.91,
    "provider": "massive"
   }
  },
