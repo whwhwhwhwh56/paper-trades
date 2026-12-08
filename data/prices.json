@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-08T06:43:10+00:00",
+ "asof": "2026-12-08T07:04:20+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-08T06:43:04+00:00",
+   "asof": "2026-12-08T07:03:54+00:00",
    "ccy": "USD",
-   "ext": 214.7,
+   "ext": 215.09,
    "mkt": "overnight_trading",
    "name": "Adobe Inc.",
    "prev": 214.91,
-   "price": 214.7,
+   "price": 215.09,
    "provider": "massive"
   },
   "APTV": {
@@ -23,13 +23,13 @@
    "provider": "yahoo"
   },
   "BAH": {
-   "asof": "2026-12-08T06:42:40+00:00",
+   "asof": "2026-12-08T06:55:57+00:00",
    "ccy": "USD",
-   "ext": 106.2963,
+   "ext": 106,
    "mkt": "overnight_trading",
    "name": "Booz Allen Hamilton Holding Corporation",
    "prev": 105.71,
-   "price": 106.2963,
+   "price": 106,
    "provider": "massive"
   },
   "BRBR": {
@@ -83,7 +83,7 @@
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-08T06:42:57+00:00",
+   "asof": "2026-12-08T07:01:51+00:00",
    "ccy": "USD",
    "ext": 57.75,
    "mkt": "overnight_trading",
