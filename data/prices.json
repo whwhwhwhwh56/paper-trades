@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-09T04:41:20+00:00",
+ "asof": "2026-12-09T05:36:58+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-09T04:37:14+00:00",
+   "asof": "2026-12-09T05:34:21+00:00",
    "ccy": "USD",
-   "ext": 219.01,
+   "ext": 220.9,
    "mkt": "overnight_trading",
    "name": "Adobe Inc.",
    "prev": 220.58,
-   "price": 219.01,
+   "price": 220.9,
    "provider": "massive"
   },
   "APTV": {
@@ -23,13 +23,13 @@
    "provider": "massive"
   },
   "BAH": {
-   "asof": "2026-12-09T04:27:21+00:00",
+   "asof": "2026-12-09T05:30:43+00:00",
    "ccy": "USD",
-   "ext": 108.11,
+   "ext": 110,
    "mkt": "overnight_trading",
    "name": "Booz Allen Hamilton Holding Corporation",
    "prev": 109.2,
-   "price": 108.11,
+   "price": 110,
    "provider": "massive"
   },
   "BRBR": {
@@ -43,13 +43,13 @@
    "provider": "yahoo"
   },
   "DECK": {
-   "asof": "2026-12-09T03:59:22+00:00",
+   "asof": "2026-12-09T05:06:26+00:00",
    "ccy": "USD",
-   "ext": 75.73,
+   "ext": 75.99,
    "mkt": "overnight_trading",
    "name": "Deckers Outdoor Corp",
    "prev": 75.75,
-   "price": 75.73,
+   "price": 75.99,
    "provider": "massive"
   },
   "EPD": {
@@ -63,13 +63,13 @@
    "provider": "yahoo"
   },
   "LDOS": {
-   "asof": "2026-12-09T04:08:24+00:00",
+   "asof": "2026-12-09T05:26:55+00:00",
    "ccy": "USD",
-   "ext": 142,
+   "ext": 142.6,
    "mkt": "overnight_trading",
    "name": "Leidos Holdings, Inc.",
    "prev": 142.33,
-   "price": 142,
+   "price": 142.6,
    "provider": "massive"
   },
   "MKC": {
@@ -83,13 +83,13 @@
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-09T04:40:33+00:00",
+   "asof": "2026-12-09T05:35:17+00:00",
    "ccy": "USD",
-   "ext": 56.83,
+   "ext": 56.79,
    "mkt": "overnight_trading",
    "name": "PayPal Holdings, Inc. Common Stock",
    "prev": 57.11,
-   "price": 56.83,
+   "price": 56.79,
    "provider": "massive"
   }
  },
