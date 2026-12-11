@@ -1,55 +1,55 @@
 {
- "asof": "2026-12-11T10:07:34+00:00",
+ "asof": "2026-12-11T10:52:21+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-11T10:05:48+00:00",
+   "asof": "2026-12-11T10:49:22+00:00",
    "ccy": "USD",
-   "ext": 200.547,
+   "ext": 202.6,
    "mkt": "early_trading",
    "name": "Adobe Inc.",
    "prev": 204.015,
-   "price": 200.547,
+   "price": 202.6,
    "provider": "massive"
   },
   "APTV": {
-   "asof": "2026-12-11T08:57:14+00:00",
+   "asof": "2026-12-11T10:21:15+00:00",
    "ccy": "USD",
-   "ext": 35.73,
+   "ext": 35.7,
    "mkt": "early_trading",
    "name": "Aptiv PLC",
    "prev": 35.87,
-   "price": 35.73,
+   "price": 35.7,
    "provider": "massive"
   },
   "BAH": {
-   "asof": "2026-12-11T09:58:33+00:00",
+   "asof": "2026-12-11T10:32:08+00:00",
    "ccy": "USD",
-   "ext": 109.01,
+   "ext": 109,
    "mkt": "early_trading",
    "name": "Booz Allen Hamilton Holding Corporation",
    "prev": 109.76,
-   "price": 109.01,
+   "price": 109,
    "provider": "massive"
   },
   "BRBR": {
-   "asof": "2026-12-11T09:42:55+00:00",
+   "asof": "2026-12-11T10:50:23+00:00",
    "ccy": "USD",
-   "ext": 16.73,
+   "ext": 16.75,
    "mkt": "early_trading",
    "name": "BellRing Brands, Inc.",
    "prev": 16.73,
-   "price": 16.73,
+   "price": 16.75,
    "provider": "massive"
   },
   "DECK": {
-   "asof": "2026-12-11T09:57:32+00:00",
+   "asof": "2026-12-11T10:22:14+00:00",
    "ccy": "USD",
-   "ext": 74.63,
+   "ext": 74.79,
    "mkt": "early_trading",
    "name": "Deckers Outdoor Corp",
    "prev": 74.63,
-   "price": 74.63,
+   "price": 74.79,
    "provider": "massive"
   },
   "EPD": {
@@ -63,33 +63,33 @@
    "provider": "massive"
   },
   "LDOS": {
-   "asof": "2026-12-11T10:06:16+00:00",
+   "asof": "2026-12-11T10:42:11+00:00",
    "ccy": "USD",
-   "ext": 142.52,
+   "ext": 142.62,
    "mkt": "early_trading",
    "name": "Leidos Holdings, Inc.",
    "prev": 143.3,
-   "price": 142.52,
+   "price": 142.62,
    "provider": "massive"
   },
   "MKC": {
-   "asof": "2026-12-11T09:52:53+00:00",
+   "asof": "2026-12-11T10:10:55+00:00",
    "ccy": "USD",
-   "ext": 48.06,
+   "ext": 48.12,
    "mkt": "early_trading",
    "name": "McCormick & Company, Incorporated Non-VTG CS",
    "prev": 48.12,
-   "price": 48.06,
+   "price": 48.12,
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-11T10:03:23+00:00",
+   "asof": "2026-12-11T10:52:06+00:00",
    "ccy": "USD",
-   "ext": 54.43,
+   "ext": 54.62,
    "mkt": "early_trading",
    "name": "PayPal Holdings, Inc. Common Stock",
    "prev": 54.56,
-   "price": 54.43,
+   "price": 54.62,
    "provider": "massive"
   }
  },
