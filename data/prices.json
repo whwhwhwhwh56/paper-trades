@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-16T09:10:10+00:00",
+ "asof": "2026-12-16T09:28:54+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-16T09:08:26+00:00",
+   "asof": "2026-12-16T09:28:50+00:00",
    "ccy": "USD",
-   "ext": 198.77,
+   "ext": 198.34,
    "mkt": "early_trading",
    "name": "Adobe Inc.",
    "prev": 198.12,
-   "price": 198.77,
+   "price": 198.34,
    "provider": "massive"
   },
   "APTV": {
@@ -53,13 +53,13 @@
    "provider": "massive"
   },
   "EPD": {
-   "asof": "2026-12-16T09:00:02+00:00",
+   "asof": "2026-12-16T09:27:13+00:00",
    "ccy": "USD",
-   "ext": 35.37,
+   "ext": 35.44,
    "mkt": "early_trading",
    "name": "Enterprise Products Partners L.P.",
    "prev": 35.37,
-   "price": 35.37,
+   "price": 35.44,
    "provider": "massive"
   },
   "LDOS": {
@@ -73,23 +73,23 @@
    "provider": "massive"
   },
   "MKC": {
-   "asof": "2026-12-16T07:25:06+00:00",
+   "asof": "2026-12-16T09:27:54+00:00",
    "ccy": "USD",
-   "ext": 47.78,
+   "ext": 47.8,
    "mkt": "early_trading",
    "name": "McCormick & Company, Incorporated Non-VTG CS",
    "prev": 48.01,
-   "price": 47.78,
+   "price": 47.8,
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-16T09:08:01+00:00",
+   "asof": "2026-12-16T09:15:09+00:00",
    "ccy": "USD",
-   "ext": 53.39,
+   "ext": 53.25,
    "mkt": "early_trading",
    "name": "PayPal Holdings, Inc. Common Stock",
    "prev": 53.05,
-   "price": 53.39,
+   "price": 53.25,
    "provider": "massive"
   }
  },
