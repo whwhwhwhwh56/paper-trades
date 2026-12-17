@@ -1,96 +1,96 @@
 {
- "asof": "2026-12-17T01:45:25+00:00",
+ "asof": "2026-12-17T23:31:45+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-16T21:00:01+00:00",
+   "asof": "2026-12-17T23:31:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 201.2655,
+   "mkt": "late_trading",
    "name": "Adobe Inc.",
-   "prev": 198.12,
-   "price": 201.28,
-   "provider": "yahoo"
+   "prev": 201.28,
+   "price": 202.45,
+   "provider": "massive"
   },
   "APTV": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 36.2,
+   "mkt": "late_trading",
    "name": "Aptiv PLC",
-   "prev": 34.17,
-   "price": 34.95,
-   "provider": "yahoo"
+   "prev": 34.95,
+   "price": 36.2,
+   "provider": "massive"
   },
   "BAH": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:31:40+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 100,
+   "mkt": "late_trading",
    "name": "Booz Allen Hamilton Holding Corporation",
-   "prev": 103.9,
-   "price": 102.67,
-   "provider": "yahoo"
+   "prev": 102.67,
+   "price": 102.08,
+   "provider": "massive"
   },
   "BRBR": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 17.47,
+   "mkt": "late_trading",
    "name": "BellRing Brands, Inc.",
-   "prev": 17.85,
-   "price": 17.78,
-   "provider": "yahoo"
+   "prev": 17.78,
+   "price": 17.47,
+   "provider": "massive"
   },
   "DECK": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
-   "name": "Deckers Outdoor Corporation",
-   "prev": 73.0,
-   "price": 73.81,
-   "provider": "yahoo"
+   "ext": 74.42,
+   "mkt": "late_trading",
+   "name": "Deckers Outdoor Corp",
+   "prev": 73.81,
+   "price": 74.42,
+   "provider": "massive"
   },
   "EPD": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 36.24,
+   "mkt": "late_trading",
    "name": "Enterprise Products Partners L.P.",
-   "prev": 35.37,
-   "price": 35.84,
-   "provider": "yahoo"
+   "prev": 35.84,
+   "price": 36.24,
+   "provider": "massive"
   },
   "LDOS": {
-   "asof": "2026-12-16T21:00:03+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 134.74,
+   "mkt": "late_trading",
    "name": "Leidos Holdings, Inc.",
-   "prev": 134.86,
-   "price": 133.41,
-   "provider": "yahoo"
+   "prev": 133.41,
+   "price": 134.74,
+   "provider": "massive"
   },
   "MKC": {
-   "asof": "2026-12-16T21:00:02+00:00",
+   "asof": "2026-12-17T23:30:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
-   "name": "McCormick & Company, Incorporated",
-   "prev": 48.01,
-   "price": 46.91,
-   "provider": "yahoo"
+   "ext": 47,
+   "mkt": "late_trading",
+   "name": "McCormick & Company, Incorporated Non-VTG CS",
+   "prev": 46.91,
+   "price": 47,
+   "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-16T21:00:00+00:00",
+   "asof": "2026-12-17T23:31:01+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
-   "name": "PayPal Holdings, Inc.",
-   "prev": 53.05,
-   "price": 53.67,
-   "provider": "yahoo"
+   "ext": 54.35,
+   "mkt": "late_trading",
+   "name": "PayPal Holdings, Inc. Common Stock",
+   "prev": 53.67,
+   "price": 54.24,
+   "provider": "massive"
   }
  },
  "source": "massive"
