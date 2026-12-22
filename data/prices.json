@@ -1,35 +1,35 @@
 {
- "asof": "2026-12-22T02:03:02+00:00",
+ "asof": "2026-12-22T02:38:35+00:00",
  "count": 9,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-22T02:02:12+00:00",
+   "asof": "2026-12-22T02:36:48+00:00",
    "ccy": "USD",
-   "ext": 202.858,
+   "ext": 202.7,
    "mkt": "overnight_trading",
    "name": "Adobe Inc.",
    "prev": 202.61,
-   "price": 202.858,
+   "price": 202.7,
    "provider": "massive"
   },
   "APTV": {
-   "asof": "2026-12-22T02:00:08+00:00",
+   "asof": "2026-12-22T02:16:38+00:00",
    "ccy": "USD",
-   "ext": 37.6,
+   "ext": 37.26,
    "mkt": "overnight_trading",
    "name": "Aptiv PLC",
    "prev": 37.59,
-   "price": 37.6,
+   "price": 37.26,
    "provider": "massive"
   },
   "BAH": {
-   "asof": "2026-12-22T02:00:04+00:00",
+   "asof": "2026-12-22T02:34:18+00:00",
    "ccy": "USD",
-   "ext": 108.2671,
+   "ext": 109.96,
    "mkt": "overnight_trading",
    "name": "Booz Allen Hamilton Holding Corporation",
    "prev": 107.32,
-   "price": 108.2671,
+   "price": 109.96,
    "provider": "massive"
   },
   "BRBR": {
@@ -43,24 +43,24 @@
    "provider": "yahoo"
   },
   "DECK": {
-   "asof": "2026-12-22T02:00:07+00:00",
+   "asof": "2026-12-22T02:27:25+00:00",
    "ccy": "USD",
-   "ext": 75.77,
+   "ext": 75.8,
    "mkt": "overnight_trading",
    "name": "Deckers Outdoor Corp",
    "prev": 75.68,
-   "price": 75.77,
+   "price": 75.8,
    "provider": "massive"
   },
   "EPD": {
-   "asof": "2026-12-21T21:00:02+00:00",
+   "asof": "2026-12-22T02:21:48+00:00",
    "ccy": "USD",
-   "ext": null,
-   "mkt": null,
+   "ext": 37.46,
+   "mkt": "overnight_trading",
    "name": "Enterprise Products Partners L.P.",
-   "prev": 36.99,
-   "price": 37.1,
-   "provider": "yahoo"
+   "prev": 37.1,
+   "price": 37.46,
+   "provider": "massive"
   },
   "LDOS": {
    "asof": "2026-12-21T21:00:02+00:00",
@@ -83,7 +83,7 @@
    "provider": "yahoo"
   },
   "PYPL": {
-   "asof": "2026-12-22T02:00:08+00:00",
+   "asof": "2026-12-22T02:36:57+00:00",
    "ccy": "USD",
    "ext": 55.45,
    "mkt": "overnight_trading",
