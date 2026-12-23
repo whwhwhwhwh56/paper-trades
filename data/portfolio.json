@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T07:10:57.028Z",
+  "updated": "2026-12-23T07:11:15.083Z",
   "trades": [
     {
       "id": "T-0001",
@@ -136,6 +136,17 @@
       "quote_symbol": null,
       "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027",
       "created": "2026-12-23T07:10:44.184Z"
+    },
+    {
+      "id": "W-0004",
+      "ticker": "UAMY",
+      "added": "2026-12-23",
+      "price_at_add": 2.97,
+      "target_price": null,
+      "qty": null,
+      "quote_symbol": null,
+      "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027",
+      "created": "2026-12-23T07:11:14.522Z"
     }
   ],
   "too_hard": [
