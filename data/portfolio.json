@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T07:26:27.022Z",
+  "updated": "2026-12-23T07:26:39.826Z",
   "trades": [
     {
       "id": "T-0001",
@@ -107,6 +107,19 @@
       "quote_symbol": null,
       "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027. Prices of these companies have also come down quite a bit YTD. Betting on market's attention shifting back to rare earth next year if China retaliates",
       "created": "2026-12-23T07:26:26.498Z"
+    },
+    {
+      "id": "T-0009",
+      "ticker": "UAMY",
+      "side": "LONG",
+      "qty": 1,
+      "entry_date": "2026-12-23",
+      "entry_price": 2.97,
+      "exit_date": null,
+      "exit_price": null,
+      "quote_symbol": null,
+      "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027. Prices of these companies have also come down quite a bit YTD. Betting on market's attention shifting back to rare earth next year if China retaliates",
+      "created": "2026-12-23T07:26:38.367Z"
     }
   ],
   "watchlist": [
