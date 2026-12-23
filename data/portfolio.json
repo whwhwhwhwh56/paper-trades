@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T07:10:44.834Z",
+  "updated": "2026-12-23T07:10:57.028Z",
   "trades": [
     {
       "id": "T-0001",
@@ -125,17 +125,6 @@
       "quote_symbol": null,
       "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027",
       "created": "2026-12-23T07:00:07.598Z"
-    },
-    {
-      "id": "W-0004",
-      "ticker": "MP",
-      "added": "2026-12-23",
-      "price_at_add": null,
-      "target_price": null,
-      "qty": null,
-      "quote_symbol": null,
-      "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027",
-      "created": "2026-12-23T07:00:17.454Z"
     },
     {
       "id": "W-0006",
