@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T07:54:52.427Z",
+  "updated": "2026-12-23T07:00:08.203Z",
   "trades": [
     {
       "id": "T-0001",
@@ -114,6 +114,17 @@
       "quote_symbol": null,
       "notes": "",
       "created": "2026-11-16T06:15:18.077Z"
+    },
+    {
+      "id": "W-0001",
+      "ticker": "CRML",
+      "added": "2026-12-23",
+      "price_at_add": 2.52,
+      "target_price": null,
+      "qty": null,
+      "quote_symbol": null,
+      "notes": "Play on China retaliation on rare earth exports following US's chip curb passed in the House on 21 Dec 2027",
+      "created": "2026-12-23T07:00:07.598Z"
     }
   ],
   "too_hard": [
