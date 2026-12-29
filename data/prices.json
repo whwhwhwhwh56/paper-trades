@@ -1,25 +1,25 @@
 {
- "asof": "2026-12-29T02:54:03+00:00",
+ "asof": "2026-12-29T03:37:13+00:00",
  "count": 14,
  "prices": {
   "ADBE": {
-   "asof": "2026-12-29T02:53:31+00:00",
+   "asof": "2026-12-29T03:27:18+00:00",
    "ccy": "USD",
-   "ext": 206.8651,
+   "ext": 206.87,
    "mkt": "overnight_trading",
    "name": "Adobe Inc.",
    "prev": 207.25,
-   "price": 206.8651,
+   "price": 206.87,
    "provider": "massive"
   },
   "APTV": {
-   "asof": "2026-12-29T02:35:39+00:00",
+   "asof": "2026-12-29T03:27:32+00:00",
    "ccy": "USD",
-   "ext": 37.74,
+   "ext": 37.77,
    "mkt": "overnight_trading",
    "name": "Aptiv PLC",
    "prev": 37.73,
-   "price": 37.74,
+   "price": 37.77,
    "provider": "massive"
   },
   "BAH": {
@@ -43,17 +43,17 @@
    "provider": "massive"
   },
   "CRML": {
-   "asof": "2026-12-29T02:53:54+00:00",
+   "asof": "2026-12-29T03:37:11+00:00",
    "ccy": "USD",
-   "ext": 3.5602,
+   "ext": 3.62,
    "mkt": "overnight_trading",
    "name": "Critical Metals Corp. Ordinary Shares",
    "prev": 3.51,
-   "price": 3.5602,
+   "price": 3.62,
    "provider": "massive"
   },
   "DECK": {
-   "asof": "2026-12-29T02:46:46+00:00",
+   "asof": "2026-12-29T03:29:42+00:00",
    "ccy": "USD",
    "ext": 74.83,
    "mkt": "overnight_trading",
@@ -83,63 +83,63 @@
    "provider": "yahoo"
   },
   "MKC": {
-   "asof": "2026-12-29T02:45:00+00:00",
+   "asof": "2026-12-29T03:18:01+00:00",
    "ccy": "USD",
-   "ext": 48.05,
+   "ext": 48.06,
    "mkt": "overnight_trading",
    "name": "McCormick & Company, Incorporated Non-VTG CS",
    "prev": 48.18,
-   "price": 48.05,
+   "price": 48.06,
    "provider": "massive"
   },
   "MP": {
-   "asof": "2026-12-29T02:54:03+00:00",
+   "asof": "2026-12-29T03:34:28+00:00",
    "ccy": "USD",
-   "ext": 42.33,
+   "ext": 42.34,
    "mkt": "overnight_trading",
    "name": "MP Materials Corp.",
    "prev": 42.09,
-   "price": 42.33,
+   "price": 42.34,
    "provider": "massive"
   },
   "PYPL": {
-   "asof": "2026-12-29T02:50:39+00:00",
+   "asof": "2026-12-29T03:18:27+00:00",
    "ccy": "USD",
-   "ext": 56.58,
+   "ext": 56.6,
    "mkt": "overnight_trading",
    "name": "PayPal Holdings, Inc. Common Stock",
    "prev": 56.81,
-   "price": 56.58,
+   "price": 56.6,
    "provider": "massive"
   },
   "UAMY": {
-   "asof": "2026-12-29T02:40:52+00:00",
+   "asof": "2026-12-29T03:32:30+00:00",
    "ccy": "USD",
-   "ext": 3.13,
+   "ext": 3.14,
    "mkt": "overnight_trading",
    "name": "United States Antimony Corporation",
    "prev": 3.12,
-   "price": 3.13,
+   "price": 3.14,
    "provider": "massive"
   },
   "USAR": {
-   "asof": "2026-12-29T02:53:38+00:00",
+   "asof": "2026-12-29T03:37:10+00:00",
    "ccy": "USD",
-   "ext": 6.94,
+   "ext": 6.9404,
    "mkt": "overnight_trading",
    "name": "USA Rare Earth, Inc. Class A Common Stock",
    "prev": 6.895,
-   "price": 6.94,
+   "price": 6.9404,
    "provider": "massive"
   },
   "UUUU": {
-   "asof": "2026-12-29T02:52:01+00:00",
+   "asof": "2026-12-29T03:36:31+00:00",
    "ccy": "USD",
-   "ext": 7.18,
+   "ext": 7.19,
    "mkt": "overnight_trading",
    "name": "Energy Fuels Inc.",
    "prev": 7.14,
-   "price": 7.18,
+   "price": 7.19,
    "provider": "massive"
   }
  },
